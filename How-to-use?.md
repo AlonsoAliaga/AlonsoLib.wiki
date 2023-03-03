@@ -4,7 +4,7 @@ First of all, you should know this is just a plugin with adventure shaded inside
 
 ## Why I made this?
 I made this because, even though [Paper](https://papermc.io) supports adventure, [Spigot](https://spigotmc.org) doesn't.\
-I make plugins for Spigot, so if I want to make it compatible with both I need this to make things easier.\
+I make plugins for Spigot, so if I want to make it compatible with both I need this to make things easier.
 
 ## Why not shading it inside my plugin?
 It would increase the .jar size. Additionally, I'd need to update each plugin when a new version is released.\
