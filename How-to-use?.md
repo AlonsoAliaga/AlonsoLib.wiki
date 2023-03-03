@@ -1,3 +1,7 @@
+# ⚠️ THIS IS FOR DEVELOPERS ONLY! ⚠️
+If you are not a developer, or you came here just because another plugin needs it.\
+Go to **[releases](https://github.com/AlonsoAliaga/AlonsoLib/releases)**, download latest version, install it and plugin should work.
+
 # How to depend on it?
 First of all, you should know this is just a plugin with adventure shaded inside.
 + [adventure-bukkit-platform](https://github.com/KyoriPowered/adventure-platform)
