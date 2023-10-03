@@ -1,8 +1,8 @@
 # Plugins using AlonsoLib
 Some of the plugins using this library are:
 ### **Plugins made by our team:**
-+ [AlonsoJoin](https://alonsoaliaga.com/AlonsoJoin) ✔️ (Pending release)
-+ [AlonsoChat](https://alonsoaliaga.com/AlonsoChat) ✔️ (Pending release)
++ [AlonsoJoin](https://alonsoaliaga.com/AlonsoJoin) ✔️
++ [AlonsoChat](https://alonsoaliaga.com/AlonsoChat) ✔️
 + [AlonsoRFTB](https://alonsoaliaga.com/AlonsoRFTB) ✔️
 + [BetterHeads](https://alonsoaliaga.com/BetterHeads) ✔️ (🛡️ Since 1.4-BETA)
 
