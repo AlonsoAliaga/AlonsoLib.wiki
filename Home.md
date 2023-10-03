@@ -9,6 +9,7 @@ The plugin contains required classes for some of my plugins.
 
 ## Included libraries:
 - [adventure-bukkit-plataform](https://github.com/KyoriPowered/adventure-platform)
+- [adventure-mini-message](https://github.com/KyoriPowered/adventure)
 
 ## Resources
 - [Spigot resource (Not released)](https://github.com/AlonsoAliaga/AlonsoLib/)
@@ -17,7 +18,7 @@ The plugin contains required classes for some of my plugins.
 - [Issue tracker](https://github.com/AlonsoAliaga/AlonsoLib/issues)
 - [Donate](https://paypal.me/AlonsoAliaga)
 - [bStats](https://bstats.org/plugin/bukkit/AlonsoLib/12887)
-- [DeveloperAPI](https://github.com/AlonsoAliaga/AlonsoBungee/wiki/AlonsoLib)
+- [How to depend on it?](https://github.com/AlonsoAliaga/AlonsoLib/wiki/How-to-use)
 
 ## Plugin statistics
 ![bStats.org](https://bstats.org/signatures/bukkit/AlonsoLib.svg)
