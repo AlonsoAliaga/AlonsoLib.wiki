@@ -1,4 +1,4 @@
-![Logo](https://i.imgur.com/Ovka2nF.png)
+![Logo](https://i.imgur.com/FChwL0D.png)
 # AlonsoLib
 Plugin with required classes and library for some of my plugins.\
 \
